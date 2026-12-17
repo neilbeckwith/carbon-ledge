@@ -1,8 +1,8 @@
-# carbon-ledge
+# Carbon Ledger
 
 Carbon Ledger — annual CO₂ emissions by country, 1750–2025.
 
-**Live site:** [neilbeckwith.github.io/carbon-ledge](https://neilbeckwith.github.io/carbon-ledge/)
+**Live site:** [neilbeckwith.github.io/carbon-ledger](https://neilbeckwith.github.io/carbon-ledger/)
 
 ## What it shows
 
